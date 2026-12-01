@@ -1,0 +1,49 @@
+name: Refresh contribution graph
+
+on:
+  schedule:
+    - cron: '27 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contribution-graph.yml
+      - scripts/contribution_graph.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-contribution-graph
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Render public contribution calendar
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
+            "https://github.com/users/${PROFILE_OWNER}/contributions" \
+            --output "$RUNNER_TEMP/contributions.html"
+          python3 scripts/contribution_graph.py \
+            "$RUNNER_TEMP/contributions.html" assets/contribution-graph.svg
+
+      - name: Publish updated image
+        run: |
+          git add assets/contribution-graph.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh public contribution graph'
+          git pull --rebase origin main
+          git push origin HEAD:main
