@@ -60,7 +60,7 @@ Built a MySQL document retrieval system for legacy records. Organized more than 
 
 ## GitHub activity
 
-[![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Pavan67u&theme=react-dark&bg_color=0B1120&color=2DD4BF&line=14B8A6&point=ffffff&hide_border=true)](https://github.com/Pavan67u#js-contribution-activity)
+[Open GitHub’s live contribution calendar and activity →](https://github.com/Pavan67u?tab=overview#js-contribution-activity)
 
 ### Recent project commits
 
@@ -73,4 +73,3 @@ Selected commits checked on 1 December 2026.
 | 30 Nov 2026 | [doc-qa-assistant](https://github.com/Pavan67u/doc-qa-assistant) | [Refresh DocuAI and scope answers to uploaded PDFs](https://github.com/Pavan67u/doc-qa-assistant/commit/314461c2aefce1461372ff0cae7923f6ab0d226a) |
 | 27 Nov 2026 | [side-quest](https://github.com/Side-Quest1/side-quest) | [Merge pull request #4 from Side-Quest1/feature/frontend-redesign](https://github.com/Side-Quest1/side-quest/commit/2a9e7a963b8c6678afe8bd2ba9f3306187e4b5e6) |
 
-[View live contribution history on GitHub](https://github.com/Pavan67u#js-contribution-activity)
