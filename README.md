@@ -60,6 +60,8 @@ Built a MySQL document retrieval system for legacy records. Organized more than 
 
 ## GitHub activity
 
+[![Public GitHub contribution graph, 30 November 2025 to 1 December 2026](assets/contribution-graph.svg)](https://github.com/Pavan67u?tab=overview#js-contribution-activity)
+
 [Open GitHub’s live contribution calendar and activity →](https://github.com/Pavan67u?tab=overview#js-contribution-activity)
 
 ### Recent project commits
