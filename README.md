@@ -1,230 +1,84 @@
-<div align="center">
+# Pavan Chary
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F2027,50:2C5364,100:00C9A7&height=260&section=header&text=Pavan%20Chary&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20•%20AI%2FML%20Engineer%20•%20Full%20Stack%20Developer&descAlignY=52&descSize=17" width="100%"/>
+Software engineer in Hyderabad, India. I build full-stack applications, document search systems, and multi-agent workflows.
 
-<a href="https://github.com/Pavan67u">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=650&lines=Designing+Multi-Agent+AI+Systems;LangGraph+%E2%80%A2+RAG+%E2%80%A2+FAISS+%E2%80%A2+FastAPI;Full+Stack+%2B+Applied+ML+Engineering;Open+to+Software+Developer+Roles" />
-</a>
+[Portfolio](https://pavan67u.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/pavan-chary-5863873aa) · [Email](mailto:charypavan685@gmail.com)
 
-<br/><br/>
+## About
 
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-0F766E?style=for-the-badge&logoColor=white&labelColor=134E4A"/>
-<img src="https://img.shields.io/badge/GPA-7.68-14B8A6?style=for-the-badge&labelColor=134E4A"/>
-<img src="https://img.shields.io/badge/Hyderabad,%20India-2DD4BF?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=134E4A"/>
+I’m a Computer Science and Engineering graduate from GITAM University. During my software internship at Ordnance Factory Medak, I built a document retrieval system for legacy records.
 
-<br/><br/>
+I’m open to software engineering, applied AI/ML, and full-stack roles. I’m currently learning more about agent orchestration, system design, and cloud deployment.
 
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://linkedin.com/in/pavan-chary-5863873aa"><img src="https://img.shields.io/badge/LinkedIn-134E4A?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:charypavan685@gmail.com"><img src="https://img.shields.io/badge/Email-0D9488?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Pavan67u"><img src="https://img.shields.io/badge/GitHub-115E59?style=for-the-badge&logo=github&logoColor=white"/></a>
+## Tech stack
 
-<br/><br/>
+| Area | Tools |
+| --- | --- |
+| Languages | Python, Java, C, SQL, JavaScript |
+| Frontend | React, HTML, CSS |
+| Backend and databases | FastAPI, Flask, MySQL, SQLite |
+| Development and deployment | Docker, Git, GitHub, VS Code |
 
-<img src="https://komarev.com/ghpvc/?username=Pavan67u&color=14B8A6&style=for-the-badge&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/Pavan67u?style=for-the-badge&color=2DD4BF&labelColor=134E4A"/>
-<img src="https://img.shields.io/github/stars/Pavan67u?style=for-the-badge&color=5EEAD4&labelColor=134E4A"/>
+## Applied AI and machine learning
 
-</div>
+- **Multi-agent systems.** Use LangGraph to give planning, research, verification, and review tasks defined stages.
+- **Document retrieval.** Break documents into passages, embed them, and use FAISS to find relevant excerpts.
+- **Model integration.** Connect model calls and tools to application workflows, then serve them through FastAPI.
 
-<br/>
+## Featured projects
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=auto&height=2&section=header"/>
+### Insight Forge · Research assistant
 
-## 🌊 About Me
+Turns a research question into a Markdown report. The LangGraph workflow gives each stage a defined role, and the React interface streams progress while the report is being prepared.
 
-I'm a Computer Science graduate who enjoys the full arc of building software — shaping the architecture, wiring the backend, and watching it run end-to-end. Recent work centers on **multi-agent AI systems** (LangGraph), **RAG pipelines** (FAISS), and production-grade FastAPI + React apps. I completed a software internship at **Ordnance Factory Medak (Government of India)**, building a document retrieval system inside a security-cleared facility.
-
-```yaml
-🎯 Focus:      Multi-Agent AI Systems · RAG & Vector Search · Full Stack Engineering
-🌱 Learning:   Advanced agent orchestration, system design, cloud deployment
-💼 Open To:    Software Developer · AI/ML Engineer · Full Stack Developer roles
+```text
+Plan → Research → Check claims → Write report
 ```
 
-<br/>
+Python · LangGraph · FastAPI · TF-IDF · React
 
-## 🌊 Tech Stack
+[View the research assistant repository](https://github.com/Pavan67u/ai-research-assistant)
 
-<div align="center">
+### Review Mind · Code review agent
 
-**Languages**
-<img src="https://skillicons.dev/icons?i=python,java,c,mysql&theme=dark"/>
+Reviews pull-request diffs through parallel security, quality, and style checks. The style reviewer retrieves repository guidelines from FAISS, and a coordinator combines the findings into structured feedback.
 
-**Frontend**
-<img src="https://skillicons.dev/icons?i=react,html,css,js&theme=dark"/>
+Python · LangGraph · FastAPI · Claude · FAISS
 
-**Backend & Databases**
-<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite&theme=dark"/>
+[View the code review repository](https://github.com/Pavan67u/ai-code-reviewer)
 
-**Tools & DevOps**
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark"/>
+### Doc Sage · Document Q&A assistant
 
-</div>
+Lets users upload a PDF and ask questions about its contents. FAISS retrieves relevant passages before the model answers. The app supports local inference through Ollama and has a React interface with conversation history.
 
-<br/>
+Python · FastAPI · React · FAISS · Ollama
 
-## 🌊 AI / ML Expertise
+[View the document Q&A repository](https://github.com/Pavan67u/doc-qa-assistant)
 
-<div align="center">
+[Browse the full project catalog](https://pavan67u.github.io/portfolio/#projects)
 
-| Domain | Proficiency | Details |
-|:--|:-:|:--|
-| 🧠 Multi-Agent Systems | ●●●●○ | LangGraph planner / researcher / fact-checker / reviewer agents |
-| 🔍 RAG & Vector Search | ●●●●○ | FAISS retrieval, embedding pipelines, long-context reasoning |
-| ⚙️ LLM Orchestration | ●●●●○ | Workflow design, prompt engineering, tool-calling agents |
-| 🚀 Applied ML Systems | ●●●○○ | End-to-end deployment via FastAPI + Docker |
+## Experience
 
-</div>
+**Software Intern, Ordnance Factory Medak (Government of India)**  
+June–July 2025 · Hyderabad, Telangana
 
-<br/>
+- Built a document retrieval system for legacy records and organized more than 20 files in a searchable MySQL database.
+- Designed a schema for document type, date, department, and keywords. Added indexed keyword search and role-based queries.
+- Validated the system with more than 50 test queries and delivered it in six weeks with a four-person team.
 
-## 🌊 Featured Projects
+## Education
 
-<details open>
-<summary><b>🔹 Insight Forge — Autonomous Research Agent</b></summary>
-<br/>
+| Qualification | Institution | Result |
+| --- | --- | --- |
+| B.Tech, Computer Science and Engineering | GITAM University | 7.68 CGPA |
+| Intermediate, Mathematics, Physics and Chemistry | Sri Chaitanya College | 85% |
 
-Plans, searches, verifies, and synthesizes information from multiple sources via a multi-agent LangGraph workflow.
+## GitHub activity
 
-| Stack | Scale | Performance | Security | Impact |
-|--|--|--|--|--|
-| LangGraph, FastAPI, FAISS | Multi-agent, session-persistent | Long-context reasoning | Source-verified citations | Cut manual research time |
+[Repositories](https://github.com/Pavan67u?tab=repositories) · [Contribution history](https://github.com/Pavan67u#js-contribution-activity)
 
-Planner, researcher, fact-checker, and report-writer agents work in sequence; FAISS-backed RAG retains findings across sessions, producing source-backed reports with minimal human input.
+## Contact
 
-**[→ View Repository](https://github.com/Pavan67u)**
-</details>
+[Email](mailto:charypavan685@gmail.com) · [LinkedIn](https://linkedin.com/in/pavan-chary-5863873aa)
 
-<details>
-<summary><b>🔹 Review Mind — Autonomous Code Review Agent</b></summary>
-<br/>
-
-Multi-agent system reviewing pull requests for quality, security, and design issues.
-
-| Stack | Scale | Performance | Security | Impact |
-|--|--|--|--|--|
-| LangGraph, FastAPI, FAISS, Docker | Containerised, production-deployed | Faster PR turnaround | RAG-aligned repo-history checks | Improved dev productivity |
-
-Specialized agents handle issue detection, fix generation, and consistency checking; GitHub Webhooks automate inline review comments.
-
-**[→ View Repository](https://github.com/Pavan67u)**
-</details>
-
-<details>
-<summary><b>🔹 Doc Sage — AI Document Q&A Assistant</b></summary>
-<br/>
-
-Upload a PDF, ask questions in plain English, get answers sourced directly from the document.
-
-| Stack | Scale | Performance | Security | Impact |
-|--|--|--|--|--|
-| Python, FastAPI, React, Docker | Fully Dockerised | Fast vectorized search | Local model inference | Working end-to-end AI assistant |
-
-React frontend with drag-and-drop upload, live Q&A, and conversation history; backend vectorizes PDF text for semantic retrieval.
-
-**[→ View Repository](https://github.com/Pavan67u)**
-</details>
-
-<br/>
-
-## 🌊 Experience
-
-**Software Intern — Ordnance Factory Medak (Government of India)**
-*June 2025 – July 2025 · Hyderabad, Telangana*
-
-Built a document retrieval system replacing manual search across legacy records in a defence manufacturing environment.
-
-- Structured MySQL schema by type, date, department, keyword — removed duplicates
-- Centralized 20+ scattered files; resolved access delays with role-based queries
-- Indexed keyword search, cutting lookup time vs. manual process
-- Validated against 50+ test queries across all SDLC stages
-- Delivered in 6 weeks as part of a 4-person team, security-cleared facility
-
-`MySQL` `Schema Design` `SDLC` `Query Optimization` `Team Collaboration`
-
-<br/>
-
-## 🌊 Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|--|--|
-| 🎓 Academic Performance | GPA 7.68 — B.Tech CSE, GITAM University |
-| 📘 Intermediate MPC | 85% — Sri Chaitanya College |
-
-</div>
-
-<br/>
-
-## 🌊 Coding Profiles
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LeetCode-0A0A0A?style=for-the-badge&logo=leetcode&logoColor=2DD4BF"/>
-<img src="https://img.shields.io/badge/GeeksforGeeks-0A0A0A?style=for-the-badge&logo=geeksforgeeks&logoColor=14B8A6"/>
-<img src="https://img.shields.io/badge/HackerRank-0A0A0A?style=for-the-badge&logo=hackerrank&logoColor=5EEAD4"/>
-<img src="https://img.shields.io/badge/CodeChef-0A0A0A?style=for-the-badge&logo=codechef&logoColor=99F6E4"/>
-
-</div>
-
-<br/>
-
-## 🌊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Pavan67u&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=2DD4BF&icon_color=5EEAD4&text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pavan67u&theme=tokyonight&hide_border=true&background=0B1120&ring=2DD4BF&fire=5EEAD4&currStreakLabel=5EEAD4" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavan67u&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=2DD4BF&text_color=c9d1d9" width="49%"/>
-
-</div>
-
-<br/>
-
-## 🌊 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Pavan67u&theme=onedark&no-frame=true&row=1&column=7&margin-w=8"/>
-
-</div>
-
-<br/>
-
-## 🌊 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pavan67u&theme=react-dark&bg_color=0B1120&color=2DD4BF&line=14B8A6&point=ffffff&hide_border=true"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Pavan67u/Pavan67u/output/github-contribution-grid-snake-dark.svg"/>
-</div>
-
-<br/>
-
-## 🌊 Connect With Me
-
-<div align="center">
-
-<a href="mailto:charypavan685@gmail.com"><img src="https://img.shields.io/badge/Gmail-0F766E?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/pavan-chary-5863873aa"><img src="https://img.shields.io/badge/LinkedIn-115E59?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/Pavan67u"><img src="https://img.shields.io/badge/GitHub-134E4A?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-*"Code is the closest thing we have to magic — write it with intent."*
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00C9A7,50:2C5364,100:0F2027&height=140&section=footer"/>
-
-</div>
+<!-- README design pass follows Unslop by Damir Sokolovsky, CC BY 4.0: https://heydamir.design/unslop -->
