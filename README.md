@@ -1,70 +1,55 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,55:0F766E,100:14B8A6&amp;height=180&amp;section=header&amp;text=Pavan%20Chary&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Software%20Engineer&amp;descAlignY=61" width="100%" alt="Pavan Chary, Software Engineer" />
+</div>
+
 # Pavan Chary
 
-Software engineer in Hyderabad, India. I build full-stack applications, document search systems, and multi-agent workflows.
+Software engineer in Hyderabad, India. I build multi-agent workflows, document search systems, and full-stack applications.
 
-[Portfolio](https://pavan67u.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/pavan-chary-5863873aa) · [Email](mailto:charypavan685@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=flat-square)](https://pavan67u.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-115E59?style=flat-square)](https://linkedin.com/in/pavan-chary-5863873aa)
+[![Email](https://img.shields.io/badge/Email-134E4A?style=flat-square)](mailto:charypavan685@gmail.com)
+[![Activity](https://img.shields.io/badge/Activity-0F766E?style=flat-square)](#github-activity)
 
 ## About
 
-I’m a Computer Science and Engineering graduate from GITAM University. During my software internship at Ordnance Factory Medak, I built a document retrieval system for legacy records.
-
-I’m open to software engineering, applied AI/ML, and full-stack roles. I’m currently learning more about agent orchestration, system design, and cloud deployment.
+I’m a B.Tech Computer Science and Engineering graduate from GITAM University with a 7.68 CGPA. I’m open to software engineering, applied AI/ML, and full-stack roles.
 
 ## Tech stack
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python, Java, C, SQL, JavaScript |
+| Languages | Python, Java, C, JavaScript, SQL |
 | Frontend | React, HTML, CSS |
 | Backend and databases | FastAPI, Flask, MySQL, SQLite |
+| Applied AI | LangGraph, FAISS, retrieval-augmented generation |
 | Development and deployment | Docker, Git, GitHub, VS Code |
 
-## Applied AI and machine learning
+## Projects
 
-- **Multi-agent systems.** Use LangGraph to give planning, research, verification, and review tasks defined stages.
-- **Document retrieval.** Break documents into passages, embed them, and use FAISS to find relevant excerpts.
-- **Model integration.** Connect model calls and tools to application workflows, then serve them through FastAPI.
-
-## Featured projects
-
-### Insight Forge · Research assistant
-
-Turns a research question into a Markdown report. The LangGraph workflow gives each stage a defined role, and the React interface streams progress while the report is being prepared.
-
-```text
-Plan → Research → Check claims → Write report
-```
-
-Python · LangGraph · FastAPI · TF-IDF · React
-
-[View the research assistant repository](https://github.com/Pavan67u/ai-research-assistant)
-
-### Review Mind · Code review agent
-
-Reviews pull-request diffs through parallel security, quality, and style checks. The style reviewer retrieves repository guidelines from FAISS, and a coordinator combines the findings into structured feedback.
-
-Python · LangGraph · FastAPI · Claude · FAISS
-
-[View the code review repository](https://github.com/Pavan67u/ai-code-reviewer)
-
-### Doc Sage · Document Q&A assistant
-
-Lets users upload a PDF and ask questions about its contents. FAISS retrieves relevant passages before the model answers. The app supports local inference through Ollama and has a React interface with conversation history.
-
-Python · FastAPI · React · FAISS · Ollama
-
-[View the document Q&A repository](https://github.com/Pavan67u/doc-qa-assistant)
-
-[Browse the full project catalog](https://pavan67u.github.io/portfolio/#projects)
+- [AI Research Assistant](https://github.com/Pavan67u/ai-research-assistant)
+- [AI Code Review Agent](https://github.com/Pavan67u/ai-code-reviewer)
+- [DocuAI](https://github.com/Pavan67u/doc-qa-assistant)
+- [Research Radar](https://github.com/Pavan67u/research-radar)
+- [Smart Traffic Monitoring System](https://github.com/Pavan67u/smart_traffic)
+- [SideQuest](https://github.com/Side-Quest1/side-quest)
+- [Expense Tracker](https://github.com/Pavan67u/expense-tracker)
+- [File Management System](https://github.com/Pavan67u/file-management)
+- [Job Application Agent](https://github.com/Pavan67u/job-application-agent)
+- [Stock Market Prediction System](https://github.com/Pavan67u/stock-predictor)
+- [ClusterScope](https://github.com/Pavan67u/customer-segmentation)
+- [SentinelAI](https://github.com/Pavan67u/anomaly-detection)
+- [E-commerce Support Agent](https://github.com/Pavan67u/E-commerce-support-agent)
+- [Agentic AI Practice Projects](https://github.com/Pavan67u/agentic-ai)
+- [Cloud Backup and Restore](https://github.com/Pavan67u/cloud-based-backup-and-retreival)
+- [Portfolio](https://github.com/Pavan67u/portfolio)
 
 ## Experience
 
 **Software Intern, Ordnance Factory Medak (Government of India)**  
 June–July 2025 · Hyderabad, Telangana
 
-- Built a document retrieval system for legacy records and organized more than 20 files in a searchable MySQL database.
-- Designed a schema for document type, date, department, and keywords. Added indexed keyword search and role-based queries.
-- Validated the system with more than 50 test queries and delivered it in six weeks with a four-person team.
+Built a MySQL document retrieval system for legacy records. Organized more than 20 files, added indexed keyword search, and validated the system with more than 50 test queries.
 
 ## Education
 
@@ -75,10 +60,17 @@ June–July 2025 · Hyderabad, Telangana
 
 ## GitHub activity
 
-[Repositories](https://github.com/Pavan67u?tab=repositories) · [Contribution history](https://github.com/Pavan67u#js-contribution-activity)
+[![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Pavan67u&theme=react-dark&bg_color=0B1120&color=2DD4BF&line=14B8A6&point=ffffff&hide_border=true)](https://github.com/Pavan67u#js-contribution-activity)
 
-## Contact
+### Recent project commits
 
-[Email](mailto:charypavan685@gmail.com) · [LinkedIn](https://linkedin.com/in/pavan-chary-5863873aa)
+Selected commits checked on 1 December 2026.
 
-<!-- README design pass follows Unslop by Damir Sokolovsky, CC BY 4.0: https://heydamir.design/unslop -->
+| Date | Repository | Commit |
+| --- | --- | --- |
+| 1 Dec 2026 | [portfolio](https://github.com/Pavan67u/portfolio) | [Update downloadable résumé](https://github.com/Pavan67u/portfolio/commit/7fde70eb29940a5f4fab07e5765dd604c68379df) |
+| 1 Dec 2026 | [ai-code-reviewer](https://github.com/Pavan67u/ai-code-reviewer) | [Add local review workspace and GitHub App integration](https://github.com/Pavan67u/ai-code-reviewer/commit/c4d30a83eae2304a31da2c3502b39ba43c2b372f) |
+| 30 Nov 2026 | [doc-qa-assistant](https://github.com/Pavan67u/doc-qa-assistant) | [Refresh DocuAI and scope answers to uploaded PDFs](https://github.com/Pavan67u/doc-qa-assistant/commit/314461c2aefce1461372ff0cae7923f6ab0d226a) |
+| 27 Nov 2026 | [side-quest](https://github.com/Side-Quest1/side-quest) | [Merge pull request #4 from Side-Quest1/feature/frontend-redesign](https://github.com/Side-Quest1/side-quest/commit/2a9e7a963b8c6678afe8bd2ba9f3306187e4b5e6) |
+
+[View live contribution history on GitHub](https://github.com/Pavan67u#js-contribution-activity)
